@@ -42,12 +42,12 @@
     "build": "tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@flowscripter/template-bun-rust-library": "^1.2.52",
+    "@flowscripter/template-bun-rust-library": "^1.2.54",
     "cowsay": "^1.6.0"
   },
   "devDependencies": {
-    "@flowscripter/dynamic-cli-framework": "^12.2.8",
-    "@flowscripter/dynamic-cli-framework-api": "^5.1.11",
+    "@flowscripter/dynamic-cli-framework": "^12.2.13",
+    "@flowscripter/dynamic-cli-framework-api": "^5.1.13",
     "@types/bun": "^1.4.5",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0"
