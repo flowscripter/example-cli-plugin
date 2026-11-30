@@ -6,7 +6,7 @@
 [![docs](https://raw.githubusercontent.com/flowscripter/example-cli-plugin/badges/docs.svg)](https://flowscripter.github.io/example-cli-plugin/index.html)
 [![license](https://raw.githubusercontent.com/flowscripter/example-cli-plugin/badges/license.svg)](https://github.com/flowscripter/example-cli-plugin/blob/main/LICENSE)
 
-> Example CLI plugin for the
+> Example CLI plugin for
 > [dynamic-cli-framework](https://github.com/flowscripter/dynamic-cli-framework)
 
 This plugin is authored against
