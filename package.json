@@ -46,8 +46,8 @@
     "cowsay": "^1.6.0"
   },
   "devDependencies": {
-    "@flowscripter/dynamic-cli-framework": "^12.2.21",
-    "@flowscripter/dynamic-cli-framework-api": "^5.1.17",
+    "@flowscripter/dynamic-cli-framework": "^12.2.22",
+    "@flowscripter/dynamic-cli-framework-api": "^5.1.18",
     "@types/bun": "^1.4.5",
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0"
