@@ -42,7 +42,7 @@
     "build": "tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@flowscripter/template-bun-rust-library": "^1.4.0",
+    "@flowscripter/template-bun-rust-library": "^1.4.1",
     "cowsay": "^1.6.0"
   },
   "devDependencies": {
