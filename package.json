@@ -1,6 +1,6 @@
 {
   "name": "@flowscripter/example-cli-plugin",
-  "version": "3.0.34",
+  "version": "3.0.35",
   "description": "Example CLI plugin for dynamic-cli-framework",
   "keywords": [
     "bun",
