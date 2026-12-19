@@ -46,15 +46,15 @@
     "cowsay": "^1.6.0"
   },
   "devDependencies": {
-    "@flowscripter/dynamic-cli-framework": "^12.3.4",
-    "@flowscripter/dynamic-cli-framework-api": "^5.2.2",
+    "@flowscripter/dynamic-cli-framework": "^12.4.0",
+    "@flowscripter/dynamic-cli-framework-api": "^5.2.3",
     "@types/bun": "^1.4.5",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0"
   },
   "peerDependencies": {
     "@flowscripter/dynamic-cli-framework-api": "*",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dynamic-cli-framework": {
     "extensionPoints": [
