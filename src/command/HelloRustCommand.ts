@@ -1,4 +1,8 @@
-import type { SubCommand, Context, PrinterService } from "@flowscripter/dynamic-cli-framework-api";
+import type {
+  SubCommand,
+  Context,
+  PrinterService,
+} from "@flowscripter/dynamic-cli-framework-api";
 import { PRINTER_SERVICE_ID } from "@flowscripter/dynamic-cli-framework-api";
 import { world } from "@flowscripter/template-bun-rust-library";
 
@@ -10,7 +14,9 @@ const helloRustCommand: SubCommand = {
   options: [],
   positionals: [],
   execute: async (context: Context) => {
-    const printerService = context.getServiceById(PRINTER_SERVICE_ID) as PrinterService;
+    const printerService = context.getServiceById(
+      PRINTER_SERVICE_ID,
+    ) as PrinterService;
     await printerService?.print("Hello ");
     world();
   },
