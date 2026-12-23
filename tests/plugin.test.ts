@@ -34,21 +34,27 @@ describe("example-cli-plugin", () => {
 
   test("plugin registers COMMAND_FACTORY extension point", () => {
     const ep = plugin.extensionDescriptors.find(
-      (d) => d.extensionPoint === DYNAMIC_CLI_FRAMEWORK_COMMAND_FACTORY_EXTENSION_POINT,
+      (d) =>
+        d.extensionPoint ===
+        DYNAMIC_CLI_FRAMEWORK_COMMAND_FACTORY_EXTENSION_POINT,
     );
     expect(ep).toBeDefined();
   });
 
   test("plugin registers SERVICE_PROVIDER_FACTORY extension point", () => {
     const ep = plugin.extensionDescriptors.find(
-      (d) => d.extensionPoint === DYNAMIC_CLI_FRAMEWORK_SERVICE_PROVIDER_FACTORY_EXTENSION_POINT,
+      (d) =>
+        d.extensionPoint ===
+        DYNAMIC_CLI_FRAMEWORK_SERVICE_PROVIDER_FACTORY_EXTENSION_POINT,
     );
     expect(ep).toBeDefined();
   });
 
   test("command factory creates hello command", async () => {
     const descriptor = plugin.extensionDescriptors.find(
-      (d) => d.extensionPoint === DYNAMIC_CLI_FRAMEWORK_COMMAND_FACTORY_EXTENSION_POINT,
+      (d) =>
+        d.extensionPoint ===
+        DYNAMIC_CLI_FRAMEWORK_COMMAND_FACTORY_EXTENSION_POINT,
     )!;
     const factory = (await descriptor.factory.create()) as CommandFactory;
     const commands = factory.getCommands();
@@ -59,9 +65,12 @@ describe("example-cli-plugin", () => {
 
   test("service provider factory creates DemoServiceProvider", async () => {
     const descriptor = plugin.extensionDescriptors.find(
-      (d) => d.extensionPoint === DYNAMIC_CLI_FRAMEWORK_SERVICE_PROVIDER_FACTORY_EXTENSION_POINT,
+      (d) =>
+        d.extensionPoint ===
+        DYNAMIC_CLI_FRAMEWORK_SERVICE_PROVIDER_FACTORY_EXTENSION_POINT,
     )!;
-    const factory = (await descriptor.factory.create()) as ServiceProviderFactory;
+    const factory =
+      (await descriptor.factory.create()) as ServiceProviderFactory;
     const providers = factory.getServiceProviders();
     expect(providers).toHaveLength(1);
     expect(providers[0]!.serviceId).toBe(DEMO_SERVICE_ID);
@@ -74,7 +83,9 @@ describe("example-cli-plugin", () => {
 
   test("helloCommand has helpTopic 'Hello'", async () => {
     const descriptor = plugin.extensionDescriptors.find(
-      (d) => d.extensionPoint === DYNAMIC_CLI_FRAMEWORK_COMMAND_FACTORY_EXTENSION_POINT,
+      (d) =>
+        d.extensionPoint ===
+        DYNAMIC_CLI_FRAMEWORK_COMMAND_FACTORY_EXTENSION_POINT,
     )!;
     const factory = (await descriptor.factory.create()) as CommandFactory;
     const commands = factory.getCommands();
@@ -83,7 +94,9 @@ describe("example-cli-plugin", () => {
 
   test("help output contains 'Hello Commands' section with 'hello'", async () => {
     const descriptor = plugin.extensionDescriptors.find(
-      (d) => d.extensionPoint === DYNAMIC_CLI_FRAMEWORK_COMMAND_FACTORY_EXTENSION_POINT,
+      (d) =>
+        d.extensionPoint ===
+        DYNAMIC_CLI_FRAMEWORK_COMMAND_FACTORY_EXTENSION_POINT,
     )!;
     const factory = (await descriptor.factory.create()) as CommandFactory;
     const commands = factory.getCommands();
@@ -140,7 +153,8 @@ describe("example-cli-plugin", () => {
       getGlobalModifierCommandsByNameProvidedByService: () => new Map(),
       getGlobalModifierCommandsByShortAliasProvidedByService: () => new Map(),
       getGlobalModifierCommandsByNameNotProvidedByService: () => new Map(),
-      getGlobalModifierCommandsByShortAliasNotProvidedByService: () => new Map(),
+      getGlobalModifierCommandsByShortAliasNotProvidedByService: () =>
+        new Map(),
       getNonModifierCommandsByName: () => new Map(),
       getGlobalCommandsByShortAlias: () => new Map(),
     };
