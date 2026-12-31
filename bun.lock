@@ -120,7 +120,7 @@
 
     "fastest-levenshtein": ["fastest-levenshtein@1.0.16", "", {}, "sha512-eRnCtTTtGZFpQCwhJiUOuxPQWRXVKYDn0b2PeHfXL6/Zi53SLAzAHfVhVWK2AryC/WH05kGfxhFIPvTF0SXQzg=="],
 
-    "figlet": ["figlet@1.13.2", "", { "dependencies": { "commander": "^14.0.0" }, "bin": { "figlet": "bin/index.js" } }, "sha512-8ZIa2T1vkK5eyt7CfJbJmoixdhiQ0XoYplCoR0sU/vINkNdCzxTVKH7nYECzMeP9hHF7D4Qb/BFcPMbwcdx1/g=="],
+    "figlet": ["figlet@1.13.3", "", { "dependencies": { "commander": "^14.0.0" }, "bin": { "figlet": "bin/index.js" } }, "sha512-lGn/33WmAAxbIzKgXG6ZvzDxOVrd8nJEsmwsvNrLWHSh7HeDNoR4+1bMAtUpsxVjL9Uzbd6CHCuAVhNmo+ERgA=="],
 
     "find-up": ["find-up@4.1.0", "", { "dependencies": { "locate-path": "^5.0.0", "path-exists": "^4.0.0" } }, "sha512-PpOwAdQ/YlXQ2vj8a3h8IipDuYRi3wceVQQGYWxNINccq40Anw7BlsEXCMbt1Zt+OLA6Fq9suIpIWD0OsnISlw=="],
 
